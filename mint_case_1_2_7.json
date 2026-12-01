@@ -8,7 +8,7 @@
    "createWirelog": true,
    "description": "Send binary message message with payload of length 65536.",
    "droppedByMe": true,
-   "duration": 3,
+   "duration": 4,
    "expectation": "Receive echo'ed binary message (with payload as sent). Clean close with normal code.",
    "expected": {
       "OK": [
@@ -27,8 +27,8 @@
       "requireClean": true
    },
    "failedByMe": false,
-   "httpRequest": "GET /runCase?case=15&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: ALPWYrdDEWJab1zw5IfhtQ==\r\n\r\n",
-   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: he6ffQon4ar6HrqEUg3fTjUeby0=\r\n\r\n",
+   "httpRequest": "GET /runCase?case=15&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: tVlt7JBHIYJYQxBrM4999Q==\r\n\r\n",
+   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: Su3LIuGRS4FyOBTfCdM5Phn0MI8=\r\n\r\n",
    "id": "1.2.7",
    "isServer": true,
    "localCloseCode": 1000,
@@ -56,7 +56,7 @@
       "28960": 1,
       "36590": 1
    },
-   "started": "2026-11-25T11:40:43.279Z",
+   "started": "2026-12-01T10:33:19.045Z",
    "trafficStats": null,
    "txFrameStats": {
       "2": 1,
@@ -118,14 +118,14 @@
          "RO",
          [
             28960,
-            "82ff0000000000010000295a4d41d7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4 ..."
+            "82ff0000000000010000620ebd009cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf0 ..."
          ]
       ],
       [
          "RO",
          [
             36590,
-            "b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4b3bfd7a4 ..."
+            "43fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf043fe9cf0 ..."
          ]
       ],
       [
@@ -138,7 +138,7 @@
          true,
          0,
          true,
-         "295a4d41"
+         "620ebd00"
       ],
       [
          "TF",
@@ -166,7 +166,7 @@
          "RO",
          [
             8,
-            "88825afddcf35915"
+            "8882416b6f6a4283"
          ]
       ],
       [
@@ -179,7 +179,7 @@
          true,
          0,
          true,
-         "5afddcf3"
+         "416b6f6a"
       ]
    ]
 }

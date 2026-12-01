@@ -8,7 +8,7 @@
    "createWirelog": true,
    "description": "Send text message message with payload of length 1 * 2**20 (1M). Sent out data in chops of 128 octets.",
    "droppedByMe": true,
-   "duration": 147,
+   "duration": 287,
    "expectation": "Receive echo'ed text message (with payload as sent).",
    "expected": {},
    "expectedClose": {
@@ -19,8 +19,8 @@
       "requireClean": true
    },
    "failedByMe": false,
-   "httpRequest": "GET /runCase?case=278&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: SEr3xrn085K3x5wgVzDCHQ==\r\n\r\n",
-   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: 5il/ITDklrOGiMzQfyqamiZItDU=\r\n\r\n",
+   "httpRequest": "GET /runCase?case=278&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: QsWxsPQ9Plls+HWsmZxe3A==\r\n\r\n",
+   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: 2V2riO9Zd9nWkmG6ZhT7iy2PbW8=\r\n\r\n",
    "id": "9.5.2",
    "isServer": true,
    "localCloseCode": 1000,
@@ -39,13 +39,12 @@
    "rxOctetStats": {
       "8": 1,
       "204": 1,
-      "14480": 1,
-      "28960": 1,
-      "29726": 1,
-      "57920": 1,
+      "36590": 1,
+      "43440": 1,
+      "51056": 1,
       "65536": 14
    },
-   "started": "2026-11-25T11:40:37.823Z",
+   "started": "2026-12-01T10:32:36.324Z",
    "trafficStats": null,
    "txFrameStats": {
       "1": 1,
@@ -108,7 +107,7 @@
          "RO",
          [
             8,
-            "88824145735042ad"
+            "8882fc3c3b6affd4"
          ]
       ],
       [
@@ -121,7 +120,7 @@
          true,
          0,
          true,
-         "41457350"
+         "fc3c3b6a"
       ]
    ]
 }

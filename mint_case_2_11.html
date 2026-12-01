@@ -202,7 +202,7 @@ pre.wirelog_tcp_closed_by_peer {color: #fff; margin: 0; background-color: #000; 
       <center><a href="https://autobahn-testsuite.readthedocs.io/" title="Autobahn WebSocket Testsuite"><img src="https://autobahn-testsuite.readthedocs.io/en/latest/_static/img/ws_protocol_test_report.png"          border="0" width="820" height="46" alt="Autobahn WebSocket Testsuite Report"></img></a></center>
       <center><a href="https://autobahn-testsuite.readthedocs.io/"           title="Autobahn WebSocket">          <img src="https://autobahn-testsuite.readthedocs.io/en/latest/_static/img/ws_protocol_test_report_autobahn.png" border="0" width="300" height="68" alt="Autobahn WebSocket">                 </img></a></center>
       <br/>
-      <p class="case case_ok">Mint - <span style="font-size: 1.3em;"><b>Case 2.11</b></span> : Pass - <span style="font-size: 0.9em;"><b>8</b> ms @ 2026-11-25T11:40:31.848Z</a></p>
+      <p class="case case_ok">Mint - <span style="font-size: 1.3em;"><b>Case 2.11</b></span> : Pass - <span style="font-size: 0.9em;"><b>11</b> ms @ 2026-12-01T10:33:09.042Z</a></p>
       <p class="case_text_block case_desc"><b>Case Description</b><br/><br/>Send 10 Pings with payload. Send out octets in octet-wise chops.</p>
       <p class="case_text_block case_expect"><b>Case Expectation</b><br/><br/>Pongs for our Pings with all the payloads. Note: This is not required by the Spec .. but we check for this behaviour anyway. Clean close with normal code.</p>
 
@@ -220,13 +220,13 @@ user-agent: mint/1.7.1
 upgrade: websocket
 connection: Upgrade
 sec-websocket-version: 13
-sec-websocket-key: ieCy+0nu5AKhL6rSKgSEXQ==</pre>
+sec-websocket-key: 02Xi27xcwqtE/9t+E4U+bA==</pre>
       <pre class="http_dump">HTTP/1.1 101 Switching Protocols
 Server: AutobahnTestSuite/25.10.1-0.10.9
 X-Powered-By: AutobahnPython/0.10.9
 Upgrade: WebSocket
 Connection: Upgrade
-Sec-WebSocket-Accept: 14rn9NkEdw3tBe4tweuAMHy4P9Y=</pre>
+Sec-WebSocket-Accept: Y59/uI/r2z+THz/xWcE5b0oF3C8=</pre>
       <br/><hr/>
       <h2>Closing Behavior</h2>
       <table>
@@ -316,31 +316,31 @@ Sec-WebSocket-Accept: 14rn9NkEdw3tBe4tweuAMHy4P9Y=</pre>
          <pre class="wirelog_tx_octets_sync">022 TX OCTETS: 2d</pre>
          <pre class="wirelog_tx_octets_sync">023 TX OCTETS: 30</pre>
          <pre class="wirelog_tx_octets_sync">024 TX OCTETS: 89</pre>
-         <pre class="wirelog_tx_octets_sync">025 TX OCTETS: 09</pre>
-         <pre class="wirelog_tx_octets_sync">026 TX OCTETS: 70</pre>
-         <pre class="wirelog_tx_octets_sync">027 TX OCTETS: 61</pre>
-         <pre class="wirelog_tx_octets_sync">028 TX OCTETS: 79</pre>
-         <pre class="wirelog_tx_octets_sync">029 TX OCTETS: 6c</pre>
-         <pre class="wirelog_tx_octets_sync">030 TX OCTETS: 6f</pre>
-         <pre class="wirelog_tx_octets_sync">031 TX OCTETS: 61</pre>
-         <pre class="wirelog_tx_octets_sync">032 TX OCTETS: 64</pre>
-         <pre class="wirelog_tx_octets_sync">033 TX OCTETS: 2d</pre>
-         <pre class="wirelog_rx_octets">034 RX OCTETS: 8a89ef8d21009fec586c80ec452ddf</pre>
-         <pre class="wirelog_rx_frame">035 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=6566386432313030</pre>
+         <pre class="wirelog_rx_octets">025 RX OCTETS: 8a89b8f4e7d9c8959eb5d79583f488</pre>
+         <pre class="wirelog_rx_frame">026 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=6238663465376439</pre>
          <pre class="wirelog_rx_frame">               payload-0</pre>
+         <pre class="wirelog_tx_octets_sync">027 TX OCTETS: 09</pre>
+         <pre class="wirelog_tx_octets_sync">028 TX OCTETS: 70</pre>
+         <pre class="wirelog_tx_octets_sync">029 TX OCTETS: 61</pre>
+         <pre class="wirelog_tx_octets_sync">030 TX OCTETS: 79</pre>
+         <pre class="wirelog_tx_octets_sync">031 TX OCTETS: 6c</pre>
+         <pre class="wirelog_tx_octets_sync">032 TX OCTETS: 6f</pre>
+         <pre class="wirelog_tx_octets_sync">033 TX OCTETS: 61</pre>
+         <pre class="wirelog_tx_octets_sync">034 TX OCTETS: 64</pre>
+         <pre class="wirelog_tx_octets_sync">035 TX OCTETS: 2d</pre>
          <pre class="wirelog_tx_octets_sync">036 TX OCTETS: 31</pre>
          <pre class="wirelog_tx_octets_sync">037 TX OCTETS: 89</pre>
          <pre class="wirelog_tx_octets_sync">038 TX OCTETS: 09</pre>
          <pre class="wirelog_tx_octets_sync">039 TX OCTETS: 70</pre>
          <pre class="wirelog_tx_octets_sync">040 TX OCTETS: 61</pre>
          <pre class="wirelog_tx_octets_sync">041 TX OCTETS: 79</pre>
-         <pre class="wirelog_tx_octets_sync">042 TX OCTETS: 6c</pre>
-         <pre class="wirelog_tx_octets_sync">043 TX OCTETS: 6f</pre>
-         <pre class="wirelog_tx_octets_sync">044 TX OCTETS: 61</pre>
-         <pre class="wirelog_tx_octets_sync">045 TX OCTETS: 64</pre>
-         <pre class="wirelog_rx_octets">046 RX OCTETS: 8a89f9d8ddb189b9a4dd96b9b99cc8</pre>
-         <pre class="wirelog_rx_frame">047 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=6639643864646231</pre>
+         <pre class="wirelog_rx_octets">042 RX OCTETS: 8a898a03dbe3fa62a28fe562bfcebb</pre>
+         <pre class="wirelog_rx_frame">043 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3861303364626533</pre>
          <pre class="wirelog_rx_frame">               payload-1</pre>
+         <pre class="wirelog_tx_octets_sync">044 TX OCTETS: 6c</pre>
+         <pre class="wirelog_tx_octets_sync">045 TX OCTETS: 6f</pre>
+         <pre class="wirelog_tx_octets_sync">046 TX OCTETS: 61</pre>
+         <pre class="wirelog_tx_octets_sync">047 TX OCTETS: 64</pre>
          <pre class="wirelog_tx_octets_sync">048 TX OCTETS: 2d</pre>
          <pre class="wirelog_tx_octets_sync">049 TX OCTETS: 32</pre>
          <pre class="wirelog_tx_octets_sync">050 TX OCTETS: 89</pre>
@@ -349,10 +349,10 @@ Sec-WebSocket-Accept: 14rn9NkEdw3tBe4tweuAMHy4P9Y=</pre>
          <pre class="wirelog_tx_octets_sync">053 TX OCTETS: 61</pre>
          <pre class="wirelog_tx_octets_sync">054 TX OCTETS: 79</pre>
          <pre class="wirelog_tx_octets_sync">055 TX OCTETS: 6c</pre>
-         <pre class="wirelog_rx_octets">056 RX OCTETS: 8a8961f0a91c1191d0700e91cd3153</pre>
-         <pre class="wirelog_rx_frame">057 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3631663061393163</pre>
+         <pre class="wirelog_tx_octets_sync">056 TX OCTETS: 6f</pre>
+         <pre class="wirelog_rx_octets">057 RX OCTETS: 8a895999e39129f89afd36f887bc6b</pre>
+         <pre class="wirelog_rx_frame">058 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3539393965333931</pre>
          <pre class="wirelog_rx_frame">               payload-2</pre>
-         <pre class="wirelog_tx_octets_sync">058 TX OCTETS: 6f</pre>
          <pre class="wirelog_tx_octets_sync">059 TX OCTETS: 61</pre>
          <pre class="wirelog_tx_octets_sync">060 TX OCTETS: 64</pre>
          <pre class="wirelog_tx_octets_sync">061 TX OCTETS: 2d</pre>
@@ -363,8 +363,8 @@ Sec-WebSocket-Accept: 14rn9NkEdw3tBe4tweuAMHy4P9Y=</pre>
          <pre class="wirelog_tx_octets_sync">066 TX OCTETS: 61</pre>
          <pre class="wirelog_tx_octets_sync">067 TX OCTETS: 79</pre>
          <pre class="wirelog_tx_octets_sync">068 TX OCTETS: 6c</pre>
-         <pre class="wirelog_rx_octets">069 RX OCTETS: 8a898e4bd0f9fe2aa995e12ab4d4bd</pre>
-         <pre class="wirelog_rx_frame">070 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3865346264306639</pre>
+         <pre class="wirelog_rx_octets">069 RX OCTETS: 8a892f4595995f24ecf54024f1b41c</pre>
+         <pre class="wirelog_rx_frame">070 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3266343539353939</pre>
          <pre class="wirelog_rx_frame">               payload-3</pre>
          <pre class="wirelog_tx_octets_sync">071 TX OCTETS: 6f</pre>
          <pre class="wirelog_tx_octets_sync">072 TX OCTETS: 61</pre>
@@ -377,41 +377,41 @@ Sec-WebSocket-Accept: 14rn9NkEdw3tBe4tweuAMHy4P9Y=</pre>
          <pre class="wirelog_tx_octets_sync">079 TX OCTETS: 61</pre>
          <pre class="wirelog_tx_octets_sync">080 TX OCTETS: 79</pre>
          <pre class="wirelog_tx_octets_sync">081 TX OCTETS: 6c</pre>
-         <pre class="wirelog_tx_octets_sync">082 TX OCTETS: 6f</pre>
-         <pre class="wirelog_tx_octets_sync">083 TX OCTETS: 61</pre>
-         <pre class="wirelog_tx_octets_sync">084 TX OCTETS: 64</pre>
-         <pre class="wirelog_tx_octets_sync">085 TX OCTETS: 2d</pre>
-         <pre class="wirelog_tx_octets_sync">086 TX OCTETS: 35</pre>
-         <pre class="wirelog_tx_octets_sync">087 TX OCTETS: 89</pre>
-         <pre class="wirelog_tx_octets_sync">088 TX OCTETS: 09</pre>
-         <pre class="wirelog_tx_octets_sync">089 TX OCTETS: 70</pre>
-         <pre class="wirelog_tx_octets_sync">090 TX OCTETS: 61</pre>
-         <pre class="wirelog_tx_octets_sync">091 TX OCTETS: 79</pre>
-         <pre class="wirelog_tx_octets_sync">092 TX OCTETS: 6c</pre>
-         <pre class="wirelog_tx_octets_sync">093 TX OCTETS: 6f</pre>
-         <pre class="wirelog_tx_octets_sync">094 TX OCTETS: 61</pre>
-         <pre class="wirelog_tx_octets_sync">095 TX OCTETS: 64</pre>
-         <pre class="wirelog_tx_octets_sync">096 TX OCTETS: 2d</pre>
-         <pre class="wirelog_tx_octets_sync">097 TX OCTETS: 36</pre>
-         <pre class="wirelog_rx_octets">098 RX OCTETS: 8a89dd4b3ed7ad2a47bbb22a5afae9</pre>
-         <pre class="wirelog_rx_frame">099 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=6464346233656437</pre>
+         <pre class="wirelog_rx_octets">082 RX OCTETS: 8a89befde425ce9c9d49d19c80088a</pre>
+         <pre class="wirelog_rx_frame">083 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=6265666465343235</pre>
          <pre class="wirelog_rx_frame">               payload-4</pre>
-         <pre class="wirelog_tx_octets_sync">100 TX OCTETS: 89</pre>
-         <pre class="wirelog_rx_octets">101 RX OCTETS: 8a89bf87b187cfe6c8ebd0e6d5aa8a</pre>
-         <pre class="wirelog_rx_frame">102 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=6266383762313837</pre>
+         <pre class="wirelog_tx_octets_sync">084 TX OCTETS: 6f</pre>
+         <pre class="wirelog_tx_octets_sync">085 TX OCTETS: 61</pre>
+         <pre class="wirelog_tx_octets_sync">086 TX OCTETS: 64</pre>
+         <pre class="wirelog_tx_octets_sync">087 TX OCTETS: 2d</pre>
+         <pre class="wirelog_tx_octets_sync">088 TX OCTETS: 35</pre>
+         <pre class="wirelog_tx_octets_sync">089 TX OCTETS: 89</pre>
+         <pre class="wirelog_tx_octets_sync">090 TX OCTETS: 09</pre>
+         <pre class="wirelog_tx_octets_sync">091 TX OCTETS: 70</pre>
+         <pre class="wirelog_tx_octets_sync">092 TX OCTETS: 61</pre>
+         <pre class="wirelog_tx_octets_sync">093 TX OCTETS: 79</pre>
+         <pre class="wirelog_tx_octets_sync">094 TX OCTETS: 6c</pre>
+         <pre class="wirelog_rx_octets">095 RX OCTETS: 8a89e7459eba9724e7d68824fa97d2</pre>
+         <pre class="wirelog_rx_frame">096 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=6537343539656261</pre>
          <pre class="wirelog_rx_frame">               payload-5</pre>
+         <pre class="wirelog_tx_octets_sync">097 TX OCTETS: 6f</pre>
+         <pre class="wirelog_tx_octets_sync">098 TX OCTETS: 61</pre>
+         <pre class="wirelog_tx_octets_sync">099 TX OCTETS: 64</pre>
+         <pre class="wirelog_tx_octets_sync">100 TX OCTETS: 2d</pre>
+         <pre class="wirelog_tx_octets_sync">101 TX OCTETS: 36</pre>
+         <pre class="wirelog_tx_octets_sync">102 TX OCTETS: 89</pre>
          <pre class="wirelog_tx_octets_sync">103 TX OCTETS: 09</pre>
-         <pre class="wirelog_rx_octets">104 RX OCTETS: 8a8926f1276256905e0e4990434f10</pre>
-         <pre class="wirelog_rx_frame">105 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3236663132373632</pre>
+         <pre class="wirelog_tx_octets_sync">104 TX OCTETS: 70</pre>
+         <pre class="wirelog_tx_octets_sync">105 TX OCTETS: 61</pre>
+         <pre class="wirelog_tx_octets_sync">106 TX OCTETS: 79</pre>
+         <pre class="wirelog_tx_octets_sync">107 TX OCTETS: 6c</pre>
+         <pre class="wirelog_tx_octets_sync">108 TX OCTETS: 6f</pre>
+         <pre class="wirelog_tx_octets_sync">109 TX OCTETS: 61</pre>
+         <pre class="wirelog_tx_octets_sync">110 TX OCTETS: 64</pre>
+         <pre class="wirelog_tx_octets_sync">111 TX OCTETS: 2d</pre>
+         <pre class="wirelog_rx_octets">112 RX OCTETS: 8a893e4932554e284b395128567808</pre>
+         <pre class="wirelog_rx_frame">113 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3365343933323535</pre>
          <pre class="wirelog_rx_frame">               payload-6</pre>
-         <pre class="wirelog_tx_octets_sync">106 TX OCTETS: 70</pre>
-         <pre class="wirelog_tx_octets_sync">107 TX OCTETS: 61</pre>
-         <pre class="wirelog_tx_octets_sync">108 TX OCTETS: 79</pre>
-         <pre class="wirelog_tx_octets_sync">109 TX OCTETS: 6c</pre>
-         <pre class="wirelog_tx_octets_sync">110 TX OCTETS: 6f</pre>
-         <pre class="wirelog_tx_octets_sync">111 TX OCTETS: 61</pre>
-         <pre class="wirelog_tx_octets_sync">112 TX OCTETS: 64</pre>
-         <pre class="wirelog_tx_octets_sync">113 TX OCTETS: 2d</pre>
          <pre class="wirelog_tx_octets_sync">114 TX OCTETS: 37</pre>
          <pre class="wirelog_tx_octets_sync">115 TX OCTETS: 89</pre>
          <pre class="wirelog_tx_octets_sync">116 TX OCTETS: 09</pre>
@@ -420,8 +420,8 @@ Sec-WebSocket-Accept: 14rn9NkEdw3tBe4tweuAMHy4P9Y=</pre>
          <pre class="wirelog_tx_octets_sync">119 TX OCTETS: 79</pre>
          <pre class="wirelog_tx_octets_sync">120 TX OCTETS: 6c</pre>
          <pre class="wirelog_tx_octets_sync">121 TX OCTETS: 6f</pre>
-         <pre class="wirelog_rx_octets">122 RX OCTETS: 8a892e1bc7345e7abe58417aa31919</pre>
-         <pre class="wirelog_rx_frame">123 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3265316263373334</pre>
+         <pre class="wirelog_rx_octets">122 RX OCTETS: 8a89ea676ca39a0615cf8506088edd</pre>
+         <pre class="wirelog_rx_frame">123 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=6561363736636133</pre>
          <pre class="wirelog_rx_frame">               payload-7</pre>
          <pre class="wirelog_tx_octets_sync">124 TX OCTETS: 61</pre>
          <pre class="wirelog_tx_octets_sync">125 TX OCTETS: 64</pre>
@@ -433,22 +433,22 @@ Sec-WebSocket-Accept: 14rn9NkEdw3tBe4tweuAMHy4P9Y=</pre>
          <pre class="wirelog_tx_octets_sync">131 TX OCTETS: 61</pre>
          <pre class="wirelog_tx_octets_sync">132 TX OCTETS: 79</pre>
          <pre class="wirelog_tx_octets_sync">133 TX OCTETS: 6c</pre>
-         <pre class="wirelog_tx_octets_sync">134 TX OCTETS: 6f</pre>
-         <pre class="wirelog_tx_octets_sync">135 TX OCTETS: 61</pre>
-         <pre class="wirelog_tx_octets_sync">136 TX OCTETS: 64</pre>
-         <pre class="wirelog_tx_octets_sync">137 TX OCTETS: 2d</pre>
-         <pre class="wirelog_tx_octets_sync">138 TX OCTETS: 39</pre>
-         <pre class="wirelog_rx_octets">139 RX OCTETS: 8a8945b0cf8b35d1b6e72ad1aba67d</pre>
-         <pre class="wirelog_rx_frame">140 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3435623063663862</pre>
+         <pre class="wirelog_rx_octets">134 RX OCTETS: 8a89701a6a2c007b13401f7b0e0148</pre>
+         <pre class="wirelog_rx_frame">135 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3730316136613263</pre>
          <pre class="wirelog_rx_frame">               payload-8</pre>
-         <pre class="wirelog_rx_octets">141 RX OCTETS: 8a89ca2ba67bba4adf17a54ac256f3</pre>
-         <pre class="wirelog_rx_frame">142 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=6361326261363762</pre>
+         <pre class="wirelog_tx_octets_sync">136 TX OCTETS: 6f</pre>
+         <pre class="wirelog_tx_octets_sync">137 TX OCTETS: 61</pre>
+         <pre class="wirelog_tx_octets_sync">138 TX OCTETS: 64</pre>
+         <pre class="wirelog_tx_octets_sync">139 TX OCTETS: 2d</pre>
+         <pre class="wirelog_tx_octets_sync">140 TX OCTETS: 39</pre>
+         <pre class="wirelog_rx_octets">141 RX OCTETS: 8a8996202773e6415e1ff941435eaf</pre>
+         <pre class="wirelog_rx_frame">142 RX FRAME : OPCODE=10, FIN=True, RSV=0, PAYLOAD-LEN=9, MASKED=True, MASK=3936323032373733</pre>
          <pre class="wirelog_rx_frame">               payload-9</pre>
          <pre class="wirelog_tx_frame">143 TX FRAME : OPCODE=8, FIN=True, RSV=0, PAYLOAD-LEN=2, MASK=None, PAYLOAD-REPEAT-LEN=None, CHOPSIZE=None, SYNC=False</pre>
          <pre class="wirelog_tx_frame">               0x03e8</pre>
          <pre class="wirelog_tx_octets">144 TX OCTETS: 880203e8</pre>
-         <pre class="wirelog_rx_octets">145 RX OCTETS: 8882b5d1aaefb639</pre>
-         <pre class="wirelog_rx_frame">146 RX FRAME : OPCODE=8, FIN=True, RSV=0, PAYLOAD-LEN=2, MASKED=True, MASK=6235643161616566</pre>
+         <pre class="wirelog_rx_octets">145 RX OCTETS: 8882062b2ef505c3</pre>
+         <pre class="wirelog_rx_frame">146 RX FRAME : OPCODE=8, FIN=True, RSV=0, PAYLOAD-LEN=2, MASKED=True, MASK=3036326232656635</pre>
          <pre class="wirelog_rx_frame">               0x03e8</pre>
          <pre class="wirelog_tcp_closed_by_me">147 TCP DROPPED BY ME</pre>
       </div>

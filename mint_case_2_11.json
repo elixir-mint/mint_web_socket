@@ -8,7 +8,7 @@
    "createWirelog": true,
    "description": "Send 10 Pings with payload. Send out octets in octet-wise chops.",
    "droppedByMe": true,
-   "duration": 8,
+   "duration": 11,
    "expectation": "Pongs for our Pings with all the payloads. Note: This is not required by the Spec .. but we check for this behaviour anyway. Clean close with normal code.",
    "expected": {
       "OK": [
@@ -62,8 +62,8 @@
       "requireClean": true
    },
    "failedByMe": false,
-   "httpRequest": "GET /runCase?case=27&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: ieCy+0nu5AKhL6rSKgSEXQ==\r\n\r\n",
-   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: 14rn9NkEdw3tBe4tweuAMHy4P9Y=\r\n\r\n",
+   "httpRequest": "GET /runCase?case=27&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: 02Xi27xcwqtE/9t+E4U+bA==\r\n\r\n",
+   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: Y59/uI/r2z+THz/xWcE5b0oF3C8=\r\n\r\n",
    "id": "2.11",
    "isServer": true,
    "localCloseCode": 1000,
@@ -125,7 +125,7 @@
       "15": 10,
       "203": 1
    },
-   "started": "2026-11-25T11:40:31.848Z",
+   "started": "2026-12-01T10:33:09.042Z",
    "trafficStats": null,
    "txFrameStats": {
       "8": 1,
@@ -398,6 +398,25 @@
          true
       ],
       [
+         "RO",
+         [
+            15,
+            "8a89b8f4e7d9c8959eb5d79583f488"
+         ]
+      ],
+      [
+         "RF",
+         [
+            9,
+            "payload-0"
+         ],
+         10,
+         true,
+         0,
+         true,
+         "b8f4e7d9"
+      ],
+      [
          "TO",
          [
             1,
@@ -470,25 +489,6 @@
          true
       ],
       [
-         "RO",
-         [
-            15,
-            "8a89ef8d21009fec586c80ec452ddf"
-         ]
-      ],
-      [
-         "RF",
-         [
-            9,
-            "payload-0"
-         ],
-         10,
-         true,
-         0,
-         true,
-         "ef8d2100"
-      ],
-      [
          "TO",
          [
             1,
@@ -537,6 +537,25 @@
          true
       ],
       [
+         "RO",
+         [
+            15,
+            "8a898a03dbe3fa62a28fe562bfcebb"
+         ]
+      ],
+      [
+         "RF",
+         [
+            9,
+            "payload-1"
+         ],
+         10,
+         true,
+         0,
+         true,
+         "8a03dbe3"
+      ],
+      [
          "TO",
          [
             1,
@@ -567,25 +586,6 @@
             "64"
          ],
          true
-      ],
-      [
-         "RO",
-         [
-            15,
-            "8a89f9d8ddb189b9a4dd96b9b99cc8"
-         ]
-      ],
-      [
-         "RF",
-         [
-            9,
-            "payload-1"
-         ],
-         10,
-         true,
-         0,
-         true,
-         "f9d8ddb1"
       ],
       [
          "TO",
@@ -652,10 +652,18 @@
          true
       ],
       [
+         "TO",
+         [
+            1,
+            "6f"
+         ],
+         true
+      ],
+      [
          "RO",
          [
             15,
-            "8a8961f0a91c1191d0700e91cd3153"
+            "8a895999e39129f89afd36f887bc6b"
          ]
       ],
       [
@@ -668,15 +676,7 @@
          true,
          0,
          true,
-         "61f0a91c"
-      ],
-      [
-         "TO",
-         [
-            1,
-            "6f"
-         ],
-         true
+         "5999e391"
       ],
       [
          "TO",
@@ -762,7 +762,7 @@
          "RO",
          [
             15,
-            "8a898e4bd0f9fe2aa995e12ab4d4bd"
+            "8a892f4595995f24ecf54024f1b41c"
          ]
       ],
       [
@@ -775,7 +775,7 @@
          true,
          0,
          true,
-         "8e4bd0f9"
+         "2f459599"
       ],
       [
          "TO",
@@ -866,6 +866,25 @@
          true
       ],
       [
+         "RO",
+         [
+            15,
+            "8a89befde425ce9c9d49d19c80088a"
+         ]
+      ],
+      [
+         "RF",
+         [
+            9,
+            "payload-4"
+         ],
+         10,
+         true,
+         0,
+         true,
+         "befde425"
+      ],
+      [
          "TO",
          [
             1,
@@ -954,6 +973,25 @@
          true
       ],
       [
+         "RO",
+         [
+            15,
+            "8a89e7459eba9724e7d68824fa97d2"
+         ]
+      ],
+      [
+         "RF",
+         [
+            9,
+            "payload-5"
+         ],
+         10,
+         true,
+         0,
+         true,
+         "e7459eba"
+      ],
+      [
          "TO",
          [
             1,
@@ -994,25 +1032,6 @@
          true
       ],
       [
-         "RO",
-         [
-            15,
-            "8a89dd4b3ed7ad2a47bbb22a5afae9"
-         ]
-      ],
-      [
-         "RF",
-         [
-            9,
-            "payload-4"
-         ],
-         10,
-         true,
-         0,
-         true,
-         "dd4b3ed7"
-      ],
-      [
          "TO",
          [
             1,
@@ -1021,50 +1040,12 @@
          true
       ],
       [
-         "RO",
-         [
-            15,
-            "8a89bf87b187cfe6c8ebd0e6d5aa8a"
-         ]
-      ],
-      [
-         "RF",
-         [
-            9,
-            "payload-5"
-         ],
-         10,
-         true,
-         0,
-         true,
-         "bf87b187"
-      ],
-      [
          "TO",
          [
             1,
             "09"
          ],
          true
-      ],
-      [
-         "RO",
-         [
-            15,
-            "8a8926f1276256905e0e4990434f10"
-         ]
-      ],
-      [
-         "RF",
-         [
-            9,
-            "payload-6"
-         ],
-         10,
-         true,
-         0,
-         true,
-         "26f12762"
       ],
       [
          "TO",
@@ -1129,6 +1110,25 @@
             "2d"
          ],
          true
+      ],
+      [
+         "RO",
+         [
+            15,
+            "8a893e4932554e284b395128567808"
+         ]
+      ],
+      [
+         "RF",
+         [
+            9,
+            "payload-6"
+         ],
+         10,
+         true,
+         0,
+         true,
+         "3e493255"
       ],
       [
          "TO",
@@ -1198,7 +1198,7 @@
          "RO",
          [
             15,
-            "8a892e1bc7345e7abe58417aa31919"
+            "8a89ea676ca39a0615cf8506088edd"
          ]
       ],
       [
@@ -1211,7 +1211,7 @@
          true,
          0,
          true,
-         "2e1bc734"
+         "ea676ca3"
       ],
       [
          "TO",
@@ -1294,6 +1294,25 @@
          true
       ],
       [
+         "RO",
+         [
+            15,
+            "8a89701a6a2c007b13401f7b0e0148"
+         ]
+      ],
+      [
+         "RF",
+         [
+            9,
+            "payload-8"
+         ],
+         10,
+         true,
+         0,
+         true,
+         "701a6a2c"
+      ],
+      [
          "TO",
          [
             1,
@@ -1337,26 +1356,7 @@
          "RO",
          [
             15,
-            "8a8945b0cf8b35d1b6e72ad1aba67d"
-         ]
-      ],
-      [
-         "RF",
-         [
-            9,
-            "payload-8"
-         ],
-         10,
-         true,
-         0,
-         true,
-         "45b0cf8b"
-      ],
-      [
-         "RO",
-         [
-            15,
-            "8a89ca2ba67bba4adf17a54ac256f3"
+            "8a8996202773e6415e1ff941435eaf"
          ]
       ],
       [
@@ -1369,7 +1369,7 @@
          true,
          0,
          true,
-         "ca2ba67b"
+         "96202773"
       ],
       [
          "TF",
@@ -1397,7 +1397,7 @@
          "RO",
          [
             8,
-            "8882b5d1aaefb639"
+            "8882062b2ef505c3"
          ]
       ],
       [
@@ -1410,7 +1410,7 @@
          true,
          0,
          true,
-         "b5d1aaef"
+         "062b2ef5"
       ]
    ]
 }

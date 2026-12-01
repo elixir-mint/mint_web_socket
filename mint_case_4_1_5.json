@@ -8,7 +8,7 @@
    "createWirelog": true,
    "description": "Send small text message, then send frame with reserved non-control <b>Opcode = 7</b> and non-empty payload, then send Ping.",
    "droppedByMe": true,
-   "duration": 2,
+   "duration": 7,
    "expectation": "Echo for first message is received, but then connection is failed immediately, since reserved opcode frame is used. A Pong is not received.",
    "expected": {
       "NON-STRICT": [],
@@ -28,8 +28,8 @@
       "requireClean": false
    },
    "failedByMe": false,
-   "httpRequest": "GET /runCase?case=39&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: vvX66qc7BCsKsVFOXLS1/g==\r\n\r\n",
-   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: w4MHyD+/rJ0leEOwAEC+jzwFlJU=\r\n\r\n",
+   "httpRequest": "GET /runCase?case=39&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: i5GKGxdkS7Jj8NJiseat9Q==\r\n\r\n",
+   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: LiQFS+/Ippf9h2AtaDSAjzWQh8g=\r\n\r\n",
    "id": "4.1.5",
    "isServer": true,
    "localCloseCode": 1000,
@@ -56,7 +56,7 @@
       "19": 1,
       "203": 1
    },
-   "started": "2026-11-25T11:40:30.384Z",
+   "started": "2026-12-01T10:32:36.301Z",
    "trafficStats": null,
    "txFrameStats": {
       "1": 1,
@@ -273,6 +273,25 @@
          true
       ],
       [
+         "RO",
+         [
+            19,
+            "818d77bea3b73fdbcfdb189283c018cccfd356"
+         ]
+      ],
+      [
+         "RF",
+         [
+            13,
+            "Hello, world!"
+         ],
+         1,
+         true,
+         0,
+         true,
+         "77bea3b7"
+      ],
+      [
          "TO",
          [
             1,
@@ -395,27 +414,8 @@
       [
          "RO",
          [
-            19,
-            "818d865a3120ce3f5d4ce9761157e9285d44a7"
-         ]
-      ],
-      [
-         "RF",
-         [
-            13,
-            "Hello, world!"
-         ],
-         1,
-         true,
-         0,
-         true,
-         "865a3120"
-      ],
-      [
-         "RO",
-         [
             8,
-            "8882f0363e2ef3dc"
+            "8882a14508f1a2af"
          ]
       ],
       [
@@ -428,7 +428,7 @@
          true,
          0,
          true,
-         "f0363e2e"
+         "a14508f1"
       ],
       [
          "TF",

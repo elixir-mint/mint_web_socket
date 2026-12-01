@@ -8,7 +8,7 @@
    "createWirelog": true,
    "description": "Send text message message with payload of length 65536. Sent out data in chops of 997 octets.",
    "droppedByMe": true,
-   "duration": 5,
+   "duration": 7,
    "expectation": "Receive echo'ed text message (with payload as sent). Clean close with normal code.",
    "expected": {
       "OK": [
@@ -27,8 +27,8 @@
       "requireClean": true
    },
    "failedByMe": false,
-   "httpRequest": "GET /runCase?case=8&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: 8XEs/P7P7O3lfO/OsNYc6g==\r\n\r\n",
-   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: Rh5tVsmurBwYolSMr8LdKklFQ3o=\r\n\r\n",
+   "httpRequest": "GET /runCase?case=8&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: IbdV4ceQI1+LXtWhanykRQ==\r\n\r\n",
+   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: sBMt0HoVEbO8d+i+s9T2qRy6a90=\r\n\r\n",
    "id": "1.1.8",
    "isServer": true,
    "localCloseCode": 1000,
@@ -56,7 +56,7 @@
       "7240": 1,
       "58310": 1
    },
-   "started": "2026-11-25T11:40:43.294Z",
+   "started": "2026-12-01T10:33:07.835Z",
    "trafficStats": null,
    "txFrameStats": {
       "1": 1,
@@ -639,14 +639,14 @@
          "RO",
          [
             7240,
-            "81ff00000000000100001fd40c2835fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe ..."
+            "81ff000000000001000013279c5e390db674390db674390db674390db674390db674390db674390db674390db674390db674390db674390db674390db674390d ..."
          ]
       ],
       [
          "RO",
          [
             58310,
-            "260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe260235fe ..."
+            "b674390db674390db674390db674390db674390db674390db674390db674390db674390db674390db674390db674390db674390db674390db674390db674390d ..."
          ]
       ],
       [
@@ -659,7 +659,7 @@
          true,
          0,
          true,
-         "1fd40c28"
+         "13279c5e"
       ],
       [
          "TF",
@@ -687,7 +687,7 @@
          "RO",
          [
             8,
-            "8882a22ae1f9a1c2"
+            "88820978fb900a90"
          ]
       ],
       [
@@ -700,7 +700,7 @@
          true,
          0,
          true,
-         "a22ae1f9"
+         "0978fb90"
       ]
    ]
 }

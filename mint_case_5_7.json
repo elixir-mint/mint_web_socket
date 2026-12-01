@@ -8,7 +8,7 @@
    "createWirelog": true,
    "description": "Send text Message fragmented into 2 fragments, one ping with payload in-between. Octets are sent in frame-wise chops.",
    "droppedByMe": true,
-   "duration": 42,
+   "duration": 43,
    "expectation": "A pong is received, then the message is echo'ed back to us.",
    "expected": {
       "OK": [
@@ -31,8 +31,8 @@
       "requireClean": true
    },
    "failedByMe": false,
-   "httpRequest": "GET /runCase?case=51&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: wdRQ5Ae5qMKt0Bst28b81A==\r\n\r\n",
-   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: LU66ECHfAkAztdyMjrY23nBGNzE=\r\n\r\n",
+   "httpRequest": "GET /runCase?case=51&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: cQro8y6B50vu8njmhst42g==\r\n\r\n",
+   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: yZxRwYrHRYghB/YqT4dRWbcCP04=\r\n\r\n",
    "id": "5.7",
    "isServer": true,
    "localCloseCode": 1000,
@@ -65,7 +65,7 @@
       "24": 1,
       "203": 1
    },
-   "started": "2026-11-25T11:40:51.607Z",
+   "started": "2026-12-01T10:32:39.241Z",
    "trafficStats": null,
    "txFrameStats": {
       "0": 1,
@@ -174,7 +174,7 @@
          "RO",
          [
             18,
-            "8a8c865edbdff637b5b8a62ebaa6ea31babb"
+            "8a8cb99d7670c9f4181799ed1709d5f21714"
          ]
       ],
       [
@@ -187,13 +187,13 @@
          true,
          0,
          true,
-         "865edbdf"
+         "b99d7670"
       ],
       [
          "RO",
          [
             24,
-            "8192f80fbf2b9e7dde4c956ad15fc969cd4a9f62da458c3d"
+            "81924d04cdfc2b76ac9b2061a3887c62bf9d2a69a8923936"
          ]
       ],
       [
@@ -206,7 +206,7 @@
          true,
          0,
          true,
-         "f80fbf2b"
+         "4d04cdfc"
       ],
       [
          "TF",
@@ -234,7 +234,7 @@
          "RO",
          [
             8,
-            "8882cd1ab620cef2"
+            "88821e4673b31dae"
          ]
       ],
       [
@@ -247,7 +247,7 @@
          true,
          0,
          true,
-         "cd1ab620"
+         "1e4673b3"
       ]
    ]
 }

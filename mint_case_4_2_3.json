@@ -28,8 +28,8 @@
       "requireClean": false
    },
    "failedByMe": false,
-   "httpRequest": "GET /runCase?case=42&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: PGqZUF2HtUKrQ3o6qUKQsQ==\r\n\r\n",
-   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: WCvjmJE2Xr4CJ6fKeB7+NOSKUdM=\r\n\r\n",
+   "httpRequest": "GET /runCase?case=42&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: vzoza8LWNgxoM8ONbrUguQ==\r\n\r\n",
+   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: InCcpY8B/pkALd00FL9UZhVt0pY=\r\n\r\n",
    "id": "4.2.3",
    "isServer": true,
    "localCloseCode": 1000,
@@ -56,7 +56,7 @@
       "19": 1,
       "203": 1
    },
-   "started": "2026-11-25T11:40:52.074Z",
+   "started": "2026-12-01T10:33:01.107Z",
    "trafficStats": null,
    "txFrameStats": {
       "1": 1,
@@ -165,7 +165,7 @@
          "RO",
          [
             19,
-            "818d2f2b27cd674e4ba1400707ba40594ba90e"
+            "818d0450efe04c35838c6b7ccf976b22838425"
          ]
       ],
       [
@@ -178,13 +178,13 @@
          true,
          0,
          true,
-         "2f2b27cd"
+         "0450efe0"
       ],
       [
          "RO",
          [
             8,
-            "888278c6a94b7b2c"
+            "88829cf98b4a9f13"
          ]
       ],
       [
@@ -197,7 +197,7 @@
          true,
          0,
          true,
-         "78c6a94b"
+         "9cf98b4a"
       ],
       [
          "TF",

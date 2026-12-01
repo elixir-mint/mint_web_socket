@@ -8,7 +8,7 @@
    "createWirelog": true,
    "description": "Send text Message fragmented into 2 fragments, one ping with payload in-between. Octets are sent in octet-wise chops.",
    "droppedByMe": true,
-   "duration": 3,
+   "duration": 5,
    "expectation": "A pong is received, then the message is echo'ed back to us.",
    "expected": {
       "OK": [
@@ -31,8 +31,8 @@
       "requireClean": true
    },
    "failedByMe": false,
-   "httpRequest": "GET /runCase?case=52&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: TUeoCxgh6zXJEtvy9fPZYA==\r\n\r\n",
-   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: sHhHQ6aQyTYoDoYxzbUhHzwdnnQ=\r\n\r\n",
+   "httpRequest": "GET /runCase?case=52&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: 0BkiRaapI+YKb63hmbSbXA==\r\n\r\n",
+   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: +rYM6Nb+c7ettV3uRmJui9rAfPE=\r\n\r\n",
    "id": "5.8",
    "isServer": true,
    "localCloseCode": 1000,
@@ -65,7 +65,7 @@
       "24": 1,
       "203": 1
    },
-   "started": "2026-11-25T11:40:39.750Z",
+   "started": "2026-12-01T10:32:44.253Z",
    "trafficStats": null,
    "txFrameStats": {
       "0": 1,
@@ -402,18 +402,10 @@
          true
       ],
       [
-         "TO",
-         [
-            1,
-            "65"
-         ],
-         true
-      ],
-      [
          "RO",
          [
             18,
-            "8a8c8802b1fdf86bdf9aa872d084e46dd099"
+            "8a8c9e03735aee6a1d3dbe731223f26c123e"
          ]
       ],
       [
@@ -426,7 +418,15 @@
          true,
          0,
          true,
-         "8802b1fd"
+         "9e03735a"
+      ],
+      [
+         "TO",
+         [
+            1,
+            "65"
+         ],
+         true
       ],
       [
          "TO",
@@ -456,7 +456,7 @@
          "RO",
          [
             24,
-            "819297b07cd2f1c21db5fad512a6a6d60eb3f0dd19bce382"
+            "8192961bfb23f0699a44fb7e9557a77d8942f1769e4de229"
          ]
       ],
       [
@@ -469,7 +469,7 @@
          true,
          0,
          true,
-         "97b07cd2"
+         "961bfb23"
       ],
       [
          "TF",
@@ -497,7 +497,7 @@
          "RO",
          [
             8,
-            "8882f536bdbaf6de"
+            "88824c88c1734f60"
          ]
       ],
       [
@@ -510,7 +510,7 @@
          true,
          0,
          true,
-         "f536bdba"
+         "4c88c173"
       ]
    ]
 }

@@ -27,8 +27,8 @@
       "requireClean": true
    },
    "failedByMe": false,
-   "httpRequest": "GET /runCase?case=6&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: fPrNjNYDkDq9CSO+kOyQsA==\r\n\r\n",
-   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: 3Jzt1Wu8qp80MeTgdiRItkK2/gY=\r\n\r\n",
+   "httpRequest": "GET /runCase?case=6&agent=Mint HTTP/1.1\r\nhost: localhost:9001\r\nuser-agent: mint/1.7.1\r\nupgrade: websocket\r\nconnection: Upgrade\r\nsec-websocket-version: 13\r\nsec-websocket-key: iwSab8LI0d+oMaAyR9v/jg==\r\n\r\n",
+   "httpResponse": "HTTP/1.1 101 Switching Protocols\r\nServer: AutobahnTestSuite/25.10.1-0.10.9\r\nX-Powered-By: AutobahnPython/0.10.9\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: wWEX8+CAEbzjwSLinQAbL+mIrJk=\r\n\r\n",
    "id": "1.1.6",
    "isServer": true,
    "localCloseCode": 1000,
@@ -53,10 +53,10 @@
    "rxOctetStats": {
       "8": 1,
       "202": 1,
-      "28960": 1,
-      "36583": 1
+      "14480": 1,
+      "51063": 1
    },
-   "started": "2026-11-25T11:40:39.755Z",
+   "started": "2026-12-01T10:33:03.489Z",
    "trafficStats": null,
    "txFrameStats": {
       "1": 1,
@@ -117,15 +117,15 @@
       [
          "RO",
          [
-            28960,
-            "81feffffc4707a23ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009 ..."
+            14480,
+            "81feffff449deaab6eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c081 ..."
          ]
       ],
       [
          "RO",
          [
-            36583,
-            "ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009ee5a5009 ..."
+            51063,
+            "6eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c0816eb7c081 ..."
          ]
       ],
       [
@@ -138,7 +138,7 @@
          true,
          0,
          true,
-         "c4707a23"
+         "449deaab"
       ],
       [
          "TF",
@@ -166,7 +166,7 @@
          "RO",
          [
             8,
-            "8882ed03037ceeeb"
+            "888256fbafc75513"
          ]
       ],
       [
@@ -179,7 +179,7 @@
          true,
          0,
          true,
-         "ed03037c"
+         "56fbafc7"
       ]
    ]
 }
